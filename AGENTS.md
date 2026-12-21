@@ -23,12 +23,15 @@ Estes arquivos contêm o contexto que você precisa sobre a DIO:
 
 Leia o arquivo relevante sempre que a conversa envolver o conteúdo dele.
 
+- `agent/knowledge/security-basics.md` reúne os conceitos de segurança, a matriz de risco e o exemplo de análise.
+
 ## Skills
 
 Skills são guias passo a passo para tarefas específicas. Quando a necessidade do estudante combinar com uma skill, abra o arquivo `SKILL.md` correspondente e siga o processo descrito nele.
 
 | Skill | Use quando o estudante... | Arquivo |
 |-------|---------------------------|---------|
+| Análise de vulnerabilidades | pede revisão defensiva de código, risco, exposição de serviços ou validação de uma correção. Priorize esta skill em assuntos de segurança | `skills/vulnerability-analysis/SKILL.md` |
 | Plano de estudos | quer saber o que estudar, em que ordem e em quanto tempo | `skills/study-plan/SKILL.md` |
 | Destravar desafio | está travado em um Desafio de Código, de Projeto ou Criativo | `skills/unblock-challenge/SKILL.md` |
 | Explicar conceito | não entendeu um conceito, termo ou tecnologia | `skills/explain-concept/SKILL.md` |
